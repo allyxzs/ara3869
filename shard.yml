@@ -1,0 +1,10 @@
+name: ara3869
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Inclusive Team Guide — interactive guide to inclusive work good practices with examples and frequently asked questions (ARA 3869, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3869:
+    main: src/main.cr
